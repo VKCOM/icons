@@ -1398,7 +1398,7 @@ __metadata:
     image-size: "npm:^2.1.0"
     kebab-case: "npm:^2.0.2"
     postcss: "npm:^8.5.33"
-    postcss-js: "npm:^5.1.0"
+    postcss-js: "npm:^5.1.1"
     property-information: "npm:^7.2.0"
     react-attr-converter: "npm:^0.3.1"
     sharp: "npm:^0.35.5"
@@ -3223,12 +3223,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-js@npm:^5.1.0":
-  version: 5.1.0
-  resolution: "postcss-js@npm:5.1.0"
+"postcss-js@npm:^5.1.1":
+  version: 5.1.1
+  resolution: "postcss-js@npm:5.1.1"
   peerDependencies:
     postcss: ^8.4.21
-  checksum: 10/d555b3106aca51cc84e7b316d5213324140a8d2ec9d2ecd593ae00fc0bd2db60383f6a2fa9bac503eb4548d681dd19abeaea6acb5ebd3ddded02a69833219bdb
+  checksum: 10/e07fd048a336130d0d0fcecf7dc684bd4c144f887480d35bbc05d17a5f9eda7401a2f707d525e5a0ebc5d057a75835d0cd692b8b28fd4f436131b4a82bfd37a7
   languageName: node
   linkType: hard
 
