@@ -1402,7 +1402,7 @@ __metadata:
     property-information: "npm:^7.2.0"
     react-attr-converter: "npm:^0.3.1"
     sharp: "npm:^0.35.5"
-    stringify-entities: "npm:^4.0.4"
+    stringify-entities: "npm:^4.0.5"
     stringify-object: "npm:^7.0.0"
     svgo: "npm:^4.1.0"
     typescript: "npm:^7.0.2"
@@ -3711,13 +3711,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stringify-entities@npm:^4.0.4":
-  version: 4.0.4
-  resolution: "stringify-entities@npm:4.0.4"
+"stringify-entities@npm:^4.0.5":
+  version: 4.0.5
+  resolution: "stringify-entities@npm:4.0.5"
   dependencies:
     character-entities-html4: "npm:^2.0.0"
     character-entities-legacy: "npm:^3.0.0"
-  checksum: 10/42bd2f37528795a7b4386bd39dc4699515fb0f0b8c418a6bb29ae205ce66eaff9e8801a2bee65b8049c918c9475a71c7e5911f6a88c19f1d84ebdcba3d881a2d
+  checksum: 10/24c434c0a8baed83c6977159ad32e15187967bdfea3063a11f160659e67b46e891dff9b2172e39bf3bb712af1c68a7617a4f42ec63b988959e361132645e0862
   languageName: node
   linkType: hard
 
