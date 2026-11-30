@@ -28,7 +28,7 @@
     "property-information": "^7.2.0",
     "react-attr-converter": "^0.3.1",
     "sharp": "^0.35.5",
-    "stringify-entities": "^4.0.4",
+    "stringify-entities": "^4.0.5",
     "stringify-object": "^7.0.0",
     "svgo": "^4.1.0"
   },
