@@ -37,7 +37,7 @@
     "@swc/core": "^1.16.22",
     "@types/node": "^26.6.11",
     "@types/react": "^19.0.1",
-    "concurrently": "^10.0.6",
+    "concurrently": "^10.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "size-limit": "^14.3.0",
