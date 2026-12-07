@@ -19,7 +19,7 @@
   "dependencies": {
     "@jsquash/oxipng": "^2.3.0",
     "@swc/core": "^1.16.22",
-    "glob": "^14.0.6",
+    "glob": "^15.0.0",
     "hast-util-from-html": "^2.1.0",
     "image-size": "^2.1.0",
     "kebab-case": "^2.0.2",
