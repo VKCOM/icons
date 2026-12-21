@@ -21,7 +21,7 @@
     "@swc/core": "^1.16.30",
     "glob": "^15.0.3",
     "hast-util-from-html": "^2.1.0",
-    "image-size": "^2.1.0",
+    "image-size": "^2.4.0",
     "kebab-case": "^2.0.2",
     "postcss": "^8.5.34",
     "postcss-js": "^5.1.1",

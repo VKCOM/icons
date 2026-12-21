@@ -1395,7 +1395,7 @@ __metadata:
     "@swc/core": "npm:^1.16.30"
     glob: "npm:^15.0.3"
     hast-util-from-html: "npm:^2.1.0"
-    image-size: "npm:^2.1.0"
+    image-size: "npm:^2.4.0"
     kebab-case: "npm:^2.0.2"
     postcss: "npm:^8.5.34"
     postcss-js: "npm:^5.1.1"
@@ -2692,12 +2692,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"image-size@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "image-size@npm:2.1.0"
+"image-size@npm:^2.4.0":
+  version: 2.4.0
+  resolution: "image-size@npm:2.4.0"
   bin:
     image-size: bin/image-size.js
-  checksum: 10/b61dcf30c06cd64e9d9f43d19e49750b927f684bf4fd738e3f5a0aa7191ee703ecd16bdcd09eee34b74820a257d3955af798b0fca088d8d6be9cfa6c5d717171
+  checksum: 10/4e69c3d7f0fca8cae31a56668575609ae768005fa5edbfcfc42acf88458014eff50d12f1d78fb61f56b2874919b1fc86700efedc93507124662fe1df8e7447ee
   languageName: node
   linkType: hard
 
