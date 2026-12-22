@@ -33,7 +33,7 @@
   "devDependencies": {
     "@size-limit/file": "^14.3.0",
     "@size-limit/webpack": "^14.3.0",
-    "@swc/cli": "^0.8.1",
+    "@swc/cli": "^0.8.2",
     "@swc/core": "^1.16.30",
     "@types/node": "^26.6.12",
     "@types/react": "^19.0.1",
