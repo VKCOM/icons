@@ -19,7 +19,6 @@
       "!**/node_modules/**/*",
       "!**/dist/**/*",
       "!**/coverage/**/*",
-      "!packages/icons/src/docs/docs.html",
       "!**/package.json"
     ]
   },
@@ -31,13 +30,7 @@
         "noSvgWithoutTitle": "off"
       }
     },
-    "includes": [
-      "**",
-      "!**/node_modules/**/*",
-      "!**/dist/**/*",
-      "!**/coverage/**/*",
-      "!packages/icons/src/docs/docs.html"
-    ]
+    "includes": ["**", "!**/node_modules/**/*", "!**/dist/**/*", "!**/coverage/**/*"]
   },
   "javascript": {
     "formatter": {
