@@ -1,6 +1,6 @@
 {
   "name": "@vkontakte/icons",
-  "version": "3.85.0",
+  "version": "3.86.0",
   "description": "SVG icons, provided as a React components. With love from VKontakte",
   "homepage": "https://vkui.io/icons/",
   "repository": {
