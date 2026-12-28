@@ -14,8 +14,13 @@ concurrency: publish-docs-redirect
 jobs:
   publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Build redirect pages
         run: node packages/icons/scripts/docs.js
@@ -23,8 +28,14 @@ jobs:
       - name: Publish redirect to GitHub Pages
         uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
         with:
-          token: ${{ secrets.DEVTOOLS_GITHUB_TOKEN }}
+          token: ${{ github.token }}
           branch: gh-pages
           folder: packages/icons/docs
           clean: true
           force: false
+
+      # Pushes made with GITHUB_TOKEN do not trigger a Pages build.
+      - name: Request GitHub Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
