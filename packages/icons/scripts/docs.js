@@ -1,31 +1,9 @@
 import * as fs from 'node:fs';
-import * as path from 'node:path';
-import { rspack } from '@rspack/core';
-import rspackConfig from './rspack.config-docs.js';
 
-console.log('creating doc');
+const template = new URL('../src/docs/index.html', import.meta.url);
+const outputDirectory = new URL('../docs/', import.meta.url);
 
-fs.rmSync(path.join(process.cwd(), 'docs'), {
-  force: true,
-  recursive: true,
-});
-
-const compiler = rspack(rspackConfig);
-
-compiler.run((err, stats) => {
-  if (err) {
-    console.error(err);
-    process.exit(1);
-  }
-
-  console.log(
-    stats.toString({
-      colors: true,
-      children: false,
-      modules: false,
-      version: false,
-      chunks: false,
-      warnings: false,
-    }),
-  );
-});
+fs.rmSync(outputDirectory, { force: true, recursive: true });
+fs.mkdirSync(outputDirectory);
+fs.copyFileSync(template, new URL('index.html', outputDirectory));
+fs.copyFileSync(template, new URL('404.html', outputDirectory));

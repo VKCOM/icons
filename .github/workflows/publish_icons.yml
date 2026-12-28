@@ -100,18 +100,6 @@ jobs:
         run: |
           yarn npm publish
 
-      - name: Creating doc
-        run: yarn docs
-
-      - name: Publishing doc
-        uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
-        with:
-          token: ${{ secrets.DEVTOOLS_GITHUB_TOKEN }}
-          branch: gh-pages
-          folder: packages/icons/docs
-          clean: false
-          force: false
-
       - name: Prepare payload data
         working-directory: .
         run: |

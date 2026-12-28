@@ -1,0 +1,30 @@
+name: Publish docs redirect
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/publish_docs_redirect.yml'
+      - 'packages/icons/scripts/docs.js'
+      - 'packages/icons/src/docs/index.html'
+  workflow_dispatch:
+
+concurrency: publish-docs-redirect
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Build redirect pages
+        run: node packages/icons/scripts/docs.js
+
+      - name: Publish redirect to GitHub Pages
+        uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
+        with:
+          token: ${{ secrets.DEVTOOLS_GITHUB_TOKEN }}
+          branch: gh-pages
+          folder: packages/icons/docs
+          clean: true
+          force: false
